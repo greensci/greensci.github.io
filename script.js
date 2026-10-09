@@ -25,7 +25,10 @@ const messages = [
     "i find breakcore corny",
     "i dont like roblox at all, boring",
     "jules what's up ?",
-    "i have a midi keyboard from 2007"
+    "i have a midi keyboard from 2007",
+    "i use a gtx 1070",
+    "i use dt 770 pro 80 ohm headphones",
+    "i like turtles"
 ];
 
 const randomLettering = document.getElementById('randomLettering');
@@ -59,6 +62,7 @@ const pages = {
     home: 'main.html',
     blog: 'blog.html',
     musicilike: 'musicilike.html',
+    toys: 'toys.html',
 };
 buttons.forEach(btn => {
     btn.addEventListener('click', () => {
