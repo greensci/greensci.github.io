@@ -2,7 +2,7 @@
 const messages = [
     "i like the xbox 360",
     "i like to play piano",
-    "im using a keyboard from 2010",
+    "im using a keyboard from 2007",
     "my display was 1680x1050",
     "i have a windows 7 install disc",
     "my xbox 360 is the fat white one",
@@ -22,13 +22,15 @@ const messages = [
     "once i fell down a wall and broke my arm now i have a scar",
     "ahhghghghghghghghghg",
     "español es mi lenguaje nativo xd",
-    "i find breakcore corny",
     "i dont like roblox at all, boring",
     "jules what's up ?",
     "i have a midi keyboard from 2007",
     "i use a gtx 1070",
     "i use dt 770 pro 80 ohm headphones",
-    "i like turtles"
+    "i like turtles",
+    "i larp constantly",
+    "my favourite app is fl studio",
+    "i love audio engineering"
 ];
 
 const randomLettering = document.getElementById('randomLettering');
