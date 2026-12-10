@@ -7,7 +7,7 @@
 }
 
 body {
-    background-color: #d4d0c8;
+    background-color: #7e7b77;
     background-image:
         repeating-linear-gradient(0deg, rgba(0,0,0,0.025) 0px, rgba(0,0,0,0.025) 1px, transparent 1px, transparent 3px);
     color: #1a1a1a;
@@ -27,7 +27,7 @@ body {
 
 .desk {
     display: flex;
-    gap: 1.25rem;
+    gap: 1.0rem;
     align-items: flex-start;
 }
 
